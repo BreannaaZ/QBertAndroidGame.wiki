@@ -107,12 +107,18 @@ There are many problems and bugs that can pop up when trying to integrate the Un
 
 ### GitHub Repository: https://github.com/BreannaaZ/QBertAndroidGame 
 
-### 
+### Unity Android Integration
+To learn more and achieve Unity integration as a library to your existing native android studio app, there are many different resources. However, this can be difficult and come with many bugs; mine had too many bugs with gradle and resources not being found so I had to build both separately rather than achieving this integration properly. But when the bugs are fully fixed you can read this documentation and follow these tutorials:  
+https://discussions.unity.com/t/integration-unity-as-a-library-in-native-android-app/744894  
+https://developer.android.com/games/engines/unity/build-in-unity  
+https://docs.unity3d.com/6000.0/Documentation/Manual/UnityasaLibrary-Android.html  
+https://medium.com/xrpractices/embedding-unity-app-inside-native-android-application-c7b82245f8af
 
-To learn more and achieve Unity integration as a library to your existing native android studio app, there are many different resources. However, this can be difficult and come with many bugs; mine had too many bugs with gradle and resources not being found so I had to build both separately rather than achieving this integration properly. But when the bugs are fully fixed you can follow these tutorials: 
+### Data Passing
+There are multiple ways you can pass data between your Android Studio app and the Unity activity if you implement Unity as a library to the Android Studio app. You can use intents and broadcasts, which are explained in some of the tutorials, as well as here: https://discussions.unity.com/t/send-data-from-android-to-unity/207176
+One thing I also tried, but didn't end up using (I used firestore to communicate data instead), is saving data to a file in one part of the app that you can then read from in the other.
 
 ### Bug Fixes
-
 There is one major bug right now with using Unity and Firebase, that will cause it to not work once built to your phone (although it will work in the editor). It will cause errors stating that Firebase could not be initialized. The solution to this is to make sure you add as a iOS build support as a module to your Unity editor version (even if you are only using Android!). This will ensure the files are built and named properly, otherwise your Android file for firebase will be empty...
 ![image](https://github.com/user-attachments/assets/a6a7c412-1f78-4bc3-bdca-e978b0d70e7f)
 
