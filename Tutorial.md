@@ -6,6 +6,10 @@ The platform focus of my app is Android Game Development. My app includes two ma
 * Android Studio Jetpack Compose with Kotlin for the app screens and firebase functionality (launching screen, statistics/leaderboard, and login).
 * Unity with C# for the game itself.
 
+## Game Details
+For the game itself, I developed a retro arcade style game inspired by the arcade game Q*Bert. This game includes a map that is a pyramid of isometric cubes, that the player can move between. There is a life count for the player, giving the player 3 lives. The enemies are meteors that fly down the pyramid; if the player and meteor collide, the player loses a life. The player also loses a life from jumping off the map/going out of bounds. The objective of the game is to jump on every cube in the map; stepping on the cube will flip its color. One every map cube is stepped on, the player progresses to the next level. On subsequent levels, the meteor enemies spawn more frequently and move faster. If the player loses, the game resets. A score is tracked along with the level to save to statistics once the player loses.
+
+
 Description of the platform focus area you studied as well as the demo app your reader will be implementing as they follow your tutorial. Use screenshots and/or video clips liberally to help your reader understand the proposed functionality of the demo app.\
 
 # Getting started  
