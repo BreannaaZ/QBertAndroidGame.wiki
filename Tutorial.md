@@ -20,7 +20,7 @@ Describe the software development environment, the reader will need on his/her m
 ### Required Software
 * Unity Hub and Unity 6: https://unity.com/download
 You can download the newest Unity Hub version, I used Unity Hub 3.10.0, and through the Unity Hub you can download the Unity editor to start your project, which I used version 6000.0.25f1.  
-Create the project and name it whatever you want, and for the project, select the one that best matches your goals; there are multiple presets. I used 2D Mobile. 
+Create the project and name it whatever you want, and for the project, select the one that best matches your goals; there are multiple presets. I used 2D Mobile. Also, go into your editor version on the UnityHub, click add modules, and add Android Build Support as a module.
 ![image](https://github.com/user-attachments/assets/caa2a4c3-d3cf-4a04-95a1-218fc2a15252)
 ![image](https://github.com/user-attachments/assets/fc49cbee-7c54-4674-9c9b-9748bbd2687d)
 
@@ -113,7 +113,7 @@ To learn more and achieve Unity integration as a library to your existing native
 
 ### Bug Fixes
 
-There is one major bug right now with using Unity and Firebase, that will cause it to not work once built to your phone (although it will work in the editor). It will cause errors stating that Firebase could not be initialized. The solution to this is to make sure you add as a module to your Unity editor version: xCode
+There is one major bug right now with using Unity and Firebase, that will cause it to not work once built to your phone (although it will work in the editor). It will cause errors stating that Firebase could not be initialized. The solution to this is to make sure you add as a iOS build support as a module to your Unity editor version (even if you are only using Android!). This will ensure the files are built and named properly, otherwise your Android file for firebase will be empty...
 ![image](https://github.com/user-attachments/assets/a6a7c412-1f78-4bc3-bdca-e978b0d70e7f)
 
 
