@@ -41,6 +41,10 @@ Set up a firebase project for authentication and firestore, and add both an andr
 ## Android Studio
 The android studio portion of the app will follow much of what we did in class. Once you create your project and have the main activity, you can create the main screen composable and other screen composables, for the login page, create account page, and statistics page. 
 
+
+
+
+
 ## Unity
 There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into file > build profiles > and change the platform from the default Windows to Android. Then go into edit > project settings > player and customize the company name and product name. Find the package name here as well and take note of it; this will be important to be able to launch the Unity game from the Android Studio built app. Also scroll down and set the API version to the same as the Android Studio project. In configuration, change scripting backend to ILC2PP, and make sure ARM64 is checked. Change the input manager to old, since it cannot be both for building on mobile (unless you want to use the new one, but my game uses the old system).
 ![image](https://github.com/user-attachments/assets/4e1df2e3-2d77-48ae-a96a-5093edebe06a)  
@@ -69,8 +73,19 @@ You can also use coroutines to do things like wait a certain amount of time befo
 
 Since most of the rest of my code here is just specific game controller functions for my own game, I will not include it all in this tutorial, since I assume you would be making your own customized/personal game rather than an exact copy of this one. To view all of this Unity game code however, you can see my linked video at the top which goes into more detail, and my GitHub repository in the unityProject folder where my scripts are held.
 
+You can test your game through the game view / editor by pressing play at the top. If you only have it setup for mobile input and you want to test it through the editor, you can download Unity Remote 5 on your phone and connect it to your desktop with a USB, and it will run it on your phone to take input when you press play. The console will show all print statements, debug statements, errors, etc.
+
+When you are finally ready to build your app, you can build it directly to your phone by going to file > build profiles > build and run. The initial build will take pretty long (mine took 20 minutes!) but subsequent builds will be faster. Make sure your phone is connected to your desktop for this. Then, the game will be built on your phone as an app that you can play, and Unity will display the logcat output for it. 
+
+To integrate it into your Android Studio app, you want to check off Export project and export it to some folder. You can then import this into Android studio from that folder. It will include two main parts, launcher and unityLibrary. You can use launcher to directly build and run the app from android studio, or use unityLibrary to use it as a library in an existing native android app and add onto it your own features, screens, etc in Android Studio. 
+There are many problems and bugs that can pop up when trying to integrate the Unity game as a library into an existing android app, so I ended up having to just build it directly to my phone separately. 
+![image](https://github.com/user-attachments/assets/c7af6d73-b11a-4fba-98a7-08ced498db0b)
+
 # Further Discussion/Conclusions.  
 Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.
 
 # See Also Section:  
 In this final section of your tutorial, provide a list of references (with hyperlinks) to similar or related tutorials, particularly those tutorials that you found helpful in learning about your topic and preparing your own demo and code tutorial.
+
+
+![image](https://github.com/user-attachments/assets/a6a7c412-1f78-4bc3-bdca-e978b0d70e7f)
