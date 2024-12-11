@@ -17,9 +17,22 @@ One of the main points of this app that extends/differs from what was covered in
 
 # Getting started  
 Describe the software development environment, the reader will need on his/her machine to complete your tutorial, including things like IDE version, dependencies, and jump off links on where to download, install tutorials, etc.
+### Required Software
+* Unity Hub and Unity 6: https://unity.com/download
+You can download the newest Unity Hub version, I used Unity Hub 3.10.0, and through the Unity Hub you can download the Unity editor to start your project, which I used version 6000.0.25f1.  
+Create the project and name it whatever you want, and for the project, select the one that best matches your goals; there are multiple presets. I used 2D Mobile. 
+
+* VSCode for C# Development 
+You can use an alternative for C# development as well, but VSCode was included in the Unity editor download and was the most convenient. You will use this to write scripts for your game objects in Unity.
+
+* Android Studio Ladybug: https://developer.android.com/studio?gad_source=1&gclid=CKqG6dKNnooDFaKvxQIddv4KLg&gclsrc=ds 
+Set up a simple empty project in Android Studio and use Jetpack Compose, let it build in Gradle.
+
+* Firebase: https://firebase.google.com/ 
+Set up a firebase project for authentication and firestore, and add both an android and unity part to it. Follow the instructions to integrate it into both. 
 
 # Step-by-step coding instructions.  
-This could be subdivided into multiple sections as you see fit, but basically this will be the “meat” of your tutorial. It will consist of code snippets, text discussing the code, figures / videos of perhaps concepts that are hard to describe in text / code. Make sure any code snippets are formatted well and readable. Readers should also be able to copy/paste code snippets in your tutorial if they are attempting to follow along in their code editor as they read.
+This could be subdivided into multiple sections as you see fit, but basically this will be the “meat” of your tutorial. It will consist of code snippets, text discussing the code, figures / videos of perhaps concepts that are hard to describe in text / code. Make sure any code snippets are formatted well and readable. Readers should also be able to copy/paste code snippets in your tutorial if they are attempting to follow along in their code editor as they read. 
 
 # Further Discussion/Conclusions.  
 Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.
