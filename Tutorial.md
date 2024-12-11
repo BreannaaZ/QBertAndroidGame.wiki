@@ -1,4 +1,5 @@
-# Recorded Tutorial Video (Overview, Demo, Code Tutorial): https://youtu.be/3K3GtdHFqYo?si=SAowsqECHBNN2S8c
+# Recorded Tutorial Video (Overview, Demo, Code Tutorial):  
+https://youtu.be/3K3GtdHFqYo?si=SAowsqECHBNN2S8c
 
 # Overview  
 The platform focus of my app is Android Game Development. 
