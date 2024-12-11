@@ -2,7 +2,9 @@
 https://youtu.be/3K3GtdHFqYo?si=SAowsqECHBNN2S8c
 
 # Overview  
-The platform focus of my app is Android Game Development. 
+The platform focus of my app is Android Game Development. My app includes two main parts: 
+* Android Studio Jetpack Compose with Kotlin for the app screens and firebase functionality (launching screen, statistics/leaderboard, and login).
+* Unity with C# for the game itself.
 
 Description of the platform focus area you studied as well as the demo app your reader will be implementing as they follow your tutorial. Use screenshots and/or video clips liberally to help your reader understand the proposed functionality of the demo app.\
 
