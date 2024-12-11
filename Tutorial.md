@@ -65,7 +65,7 @@ My AuthViewModel includes all the functions to handle authetication and firestor
 And here are the variables I set in my AuthViewModel, which I observe in my main composable and statistics screen.   
 ![image](https://github.com/user-attachments/assets/3cb27459-ff54-405c-9dce-a2b0de546091)  
 
-Once all your composables, navigation, unity integration, etc., are all prepared, you can simply build the app to your phone and run it!
+Once all your composables, navigation, unity integration, etc., are all prepared, you can simply build the app to your phone and run it! Make sure the Unity game is built first so you can actually start it from the main screen.
 
 ## Unity
 There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into file > build profiles > and change the platform from the default Windows to Android. Then go into edit > project settings > player and customize the company name and product name. Find the package name here as well and take note of it; this will be important to be able to launch the Unity game from the Android Studio built app. Also scroll down and set the API version to the same as the Android Studio project. In configuration, change scripting backend to ILC2PP, and make sure ARM64 is checked. Change the input manager to old, since it cannot be both for building on mobile (unless you want to use the new one, but my game uses the old system).
