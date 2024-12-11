@@ -43,7 +43,11 @@ The android studio portion of the app will follow much of what we did in class. 
 
 ## Unity
 There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into file > build profiles > and change the platform from the default Windows to Android. Then go into edit > project settings > player and customize the company name and product name. Find the package name here as well and take note of it; this will be important to be able to launch the Unity game from the Android Studio built app. Also scroll down and set the API version to the same as the Android Studio project. In configuration, change scripting backend to ILC2PP, and make sure ARM64 is checked. Change the input manager to old, since it cannot be both for building on mobile (unless you want to use the new one, but my game uses the old system).
-![image](https://github.com/user-attachments/assets/4e1df2e3-2d77-48ae-a96a-5093edebe06a)
+![image](https://github.com/user-attachments/assets/4e1df2e3-2d77-48ae-a96a-5093edebe06a)  
+
+Now you are ready to actually build the game. Firstly name the scene you are working in. Then I recommend going into the assets and creating a folder for scripts and sprites. Plan out your game and add any assets you will be using to the sprites folder, you can find free game assets online through sites like OpenGameArt.org or Itch.io. Add things here such as sound bytes, player or enemy sprites, game textures, background images, animations, etc. 
+Once you have all these resources prepared, you can start adding things to the scene and positioning everything. Drag in a background, your player sprite, etc. Dragging in sprite sheets will automatically create an animation for you. Make sure to position everything in view of the camera, and you can open the game tab view to see how it looks like on the player's screen. In the scene you can also right click to create empty objects to just hold scripts like your game controller and also add a UI with the TextMeshPro package that will install. The inspector on the right will let you further customize and modify game objects that you create/drag in.
+![image](https://github.com/user-attachments/assets/80301785-a090-444f-a98f-55c11bc19446)
 
 
 
