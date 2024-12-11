@@ -13,7 +13,7 @@ For the game itself, I developed a retro arcade style game inspired by the arcad
 On the Android Studio Jetpack Compose end, I have multiple screens. The main screen includes a button to launch the Unity game. There is also a button and screen to sign out or login, create an account, and a screen to view statistics, which shows a global leaderboard of the top 10 games/players and the user's own game history. 
 
 ### Main Point
-One of the main points of this app that extends/differs from what was covered in class was to learn about Unity mobile development and how to integrate it into an existing Android Studio app. This was done through using intents. Here I used an intent to launch the built Unity app, but it can also be included as a library in your Android Studio App to package it all together and build at once.
+One of the main points of this app that extends/differs from what was covered in class was to learn about Unity mobile development and how to integrate it into an existing Android Studio app. This also included using intents. Here I used an intent to launch the built Unity app, but it can also be included as a library in your Android Studio App to package it all together and build at once.
 
 # Getting started  
 Describe the software development environment, the reader will need on his/her machine to complete your tutorial, including things like IDE version, dependencies, and jump off links on where to download, install tutorials, etc.
