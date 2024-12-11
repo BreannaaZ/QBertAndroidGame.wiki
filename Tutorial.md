@@ -126,15 +126,15 @@ Another bug that may cause your Unity app to fail on your phone but not in the e
 
 # See Also Section:  
 * Unity Development Documentation / Guide 
-* *     https://developer.android.com/games/engines/unity/start-in-unity 
+  *     https://developer.android.com/games/engines/unity/start-in-unity 
 * Unity and Android Studio Integration Tutorial  
-*      https://discussions.unity.com/t/integration-unity-as-a-library-in-native-android-app/744894
-*      https://developer.android.com/training/basics/intents/sending  
+  *      https://discussions.unity.com/t/integration-unity-as-a-library-in-native-android-app/744894
+  *      https://developer.android.com/training/basics/intents/sending  
 * Firebase and Android Studio + Unity
-*      https://firebase.google.com/docs/unity/setup 
-*      https://developer.android.com/studio/write/firebase 
+  *      https://firebase.google.com/docs/unity/setup 
+  *      https://developer.android.com/studio/write/firebase 
 * Android Studio Jetpack Compose/Kotlin
-*      https://developer.android.com/jetpack?gad_source=1&gclid=CKXC6aWLnooDFcW8xQIdNHMBdw&gclsrc=ds 
+  *      https://developer.android.com/jetpack?gad_source=1&gclid=CKXC6aWLnooDFcW8xQIdNHMBdw&gclsrc=ds 
 * Assets credits are included in my GitHub repositories’ read me. 
 
 
