@@ -39,7 +39,29 @@ Set up a firebase project for authentication and firestore, and add both an andr
 # Step-by-step coding instructions.  
 
 ## Android Studio
-The android studio portion of the app will follow much of what we did in class. Once you create your project and have the main activity, you can create the main screen composable and other screen composables, for the login page, create account page, and statistics page. 
+The android studio portion of the app will follow much of what we did in class. Once you create your project and have the main activity, you can create the main screen composable and other screen composables, for the login page, create account page, and statistics page. Pictured below is my setup for my different Kotlin files:  
+![image](https://github.com/user-attachments/assets/6b3ba9de-63b0-4ec9-8e9b-6ffc38d3d3df)  
+Note: I didn't end up actually using the UnityHandlerActivity here so that can be omitted. 
+Here are my different composables for the screens. I passed the authViewModel to them: 
+![image](https://github.com/user-attachments/assets/c574b771-5e4e-45e6-a57a-220643d0bc5b)
+![image](https://github.com/user-attachments/assets/e4204cd9-ac6f-43e5-bf9c-703adf92d522)
+![image](https://github.com/user-attachments/assets/02b8c3e6-434a-4ba7-b7f9-82ae44de5378)
+![image](https://github.com/user-attachments/assets/84fa279e-a840-4eba-8a78-a4f2f27d5eda)
+![image](https://github.com/user-attachments/assets/a019a9f5-e4a6-4b22-8638-0c41c9ec4bba)
+
+The code for the composable functions themselves isn't really anything new from what we covered in class, so I will not go into detail in this tutorial; to see the code in more detail for them, view my recorded video or my GitHub repository. 
+
+In my MainActivity, I initialize Firebase and my view model, and call my AppNavigation composable, which has the main composable as the landing screen.
+![image](https://github.com/user-attachments/assets/5f9921ae-cfd6-484b-abee-631689b0873d)
+
+The main new thing I added here from what was covered in class was using an intent to launch my Unity game from the Android Studio app. Here is my function to do that, which takes the package name of the Unity app, which you could find in your Unity project in player settings. The flags here are used to track the unity activity.   
+![image](https://github.com/user-attachments/assets/551d4ce5-fe20-47f6-b046-85e8bc973119)  
+You can then call intent this to launch the game from a button press like so:  
+![image](https://github.com/user-attachments/assets/fe8bbeea-b88b-4a79-aefd-1e7944f77aa9)  
+Make sure to declare the context before this with something like: val context = LocalContext.current as? MainActivity
+
+
+
 
 
 
@@ -78,8 +100,8 @@ You can test your game through the game view / editor by pressing play at the to
 When you are finally ready to build your app, you can build it directly to your phone by going to file > build profiles > build and run. The initial build will take pretty long (mine took 20 minutes!) but subsequent builds will be faster. Make sure your phone is connected to your desktop for this. Then, the game will be built on your phone as an app that you can play, and Unity will display the logcat output for it. 
 
 To integrate it into your Android Studio app, you want to check off Export project and export it to some folder. You can then import this into Android studio from that folder. It will include two main parts, launcher and unityLibrary. You can use launcher to directly build and run the app from android studio, or use unityLibrary to use it as a library in an existing native android app and add onto it your own features, screens, etc in Android Studio. 
-There are many problems and bugs that can pop up when trying to integrate the Unity game as a library into an existing android app, so I ended up having to just build it directly to my phone separately. 
-![image](https://github.com/user-attachments/assets/c7af6d73-b11a-4fba-98a7-08ced498db0b)
+There are many problems and bugs that can pop up when trying to integrate the Unity game as a library into an existing android app, so I ended up having to just build it directly to my phone separately.   
+![image](https://github.com/user-attachments/assets/c7af6d73-b11a-4fba-98a7-08ced498db0b)  
 
 # Further Discussion/Conclusions.  
 Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.
