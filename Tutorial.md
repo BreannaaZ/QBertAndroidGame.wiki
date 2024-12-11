@@ -104,10 +104,24 @@ There are many problems and bugs that can pop up when trying to integrate the Un
 ![image](https://github.com/user-attachments/assets/c7af6d73-b11a-4fba-98a7-08ced498db0b)  
 
 # Further Discussion/Conclusions.  
+
+### GitHub Repository: https://github.com/BreannaaZ/QBertAndroidGame 
+
+### 
+
+To learn more and achieve Unity integration as a library to your existing native android studio app, there are many different resources. However, this can be difficult and come with many bugs; mine had too many bugs with gradle and resources not being found so I had to build both separately rather than achieving this integration properly. But when the bugs are fully fixed you can follow these tutorials: 
+
+### Bug Fixes
+
+There is one major bug right now with using Unity and Firebase, that will cause it to not work once built to your phone (although it will work in the editor). It will cause errors stating that Firebase could not be initialized. The solution to this is to make sure you add as a module to your Unity editor version: xCode
+![image](https://github.com/user-attachments/assets/a6a7c412-1f78-4bc3-bdca-e978b0d70e7f)
+
+
+
+
 Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.
 
 # See Also Section:  
 In this final section of your tutorial, provide a list of references (with hyperlinks) to similar or related tutorials, particularly those tutorials that you found helpful in learning about your topic and preparing your own demo and code tutorial.
 
 
-![image](https://github.com/user-attachments/assets/a6a7c412-1f78-4bc3-bdca-e978b0d70e7f)
