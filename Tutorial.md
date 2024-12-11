@@ -55,19 +55,18 @@ There are a few important notes for some game objects. If you want to add functi
 In the scripts folder you create in assets, right click and create a MonoBehavior script. You can create different ones for the different game functions and objects. The two main scripts in my game are the GameController, which I attatched to an empty object, and the Player script which I added as a component to the Player. The GameController has a reference to the Player. The player script mainly handles player movement, animation, and collisions, and the GameController handles resetting/progressing the game, spawning enemies, tracking score and lives, etc. Shown is my VSCode editor with the GameController open: 
 ![image](https://github.com/user-attachments/assets/b3b8a743-7ba1-4dbe-a091-1a264f297f61)
 
-In the game scripts, there are a few key things to know. The Awake() function is called only once at initialization, and Start() is called when the script is enabled, and Update() is called continuously; Update() is your main game loop that you will want to add actions that will constantly be occurring (ex. checking and handling input). Firstly in your scripts make sure to initialize all your variables and other components the script will depend on. You can then assign/set them in the Awake() or Start() function using variable_name = GetComponent<ComponentName>(); or variable_name = FindObjectsOfType<>(ObjectName); to set variables to other objects in the scene or set variables to components on the object (ex. in player you want to get the player's renderer component to handle enabling/disabling it, flipping it, etc.).
-![image](https://github.com/user-attachments/assets/1c443d09-a860-4c76-bee0-4a1ddeb5eb42)
+In the game scripts, there are a few key things to know. The Awake() function is called only once at initialization, and Start() is called when the script is enabled, and Update() is called continuously; Update() is your main game loop that you will want to add actions that will constantly be occurring (ex. checking and handling input). Firstly in your scripts make sure to initialize all your variables and other components the script will depend on. You can then assign/set them in the Awake() or Start() function using variable_name = GetComponent<ComponentName>(); or variable_name = FindObjectsOfType<>(ObjectName); to set variables to other objects in the scene or set variables to components on the object (ex. in player you want to get the player's renderer component to handle enabling/disabling it, flipping it, etc.).  
+![image](https://github.com/user-attachments/assets/1c443d09-a860-4c76-bee0-4a1ddeb5eb42)  
 
-Now, just add functions as you need to handle your game, such as checking for a win/loss, checking for input, etc., and call these in Update(). This is how I get swipe input:
-![image](https://github.com/user-attachments/assets/cc1df90f-2f97-43d6-92c9-a0db39908361)
+Now, just add functions as you need to handle your game, such as checking for a win/loss, checking for input, etc., and call these in Update(). This is how I get swipe input:  
+![image](https://github.com/user-attachments/assets/cc1df90f-2f97-43d6-92c9-a0db39908361)  
 
-Another important function Unity provides is checking for a collision trigger, which I have here to check if the player collides with an enemy:
-![image](https://github.com/user-attachments/assets/c744f4a6-399b-4a40-8794-fcdcf8f22bbd)
+Another important function Unity provides is checking for a collision trigger, which I have here to check if the player collides with an enemy:  
+![image](https://github.com/user-attachments/assets/c744f4a6-399b-4a40-8794-fcdcf8f22bbd)  
 
+You can also use coroutines to do things like wait a certain amount of time before performing some actions; this is explained more in my video linked at the top. I used this to add delays to the player respawning to show the explosion animation, and to add a delay to show the game over/next level screen before resetting/starting a new level.
 
-
-
-This could be subdivided into multiple sections as you see fit, but basically this will be the “meat” of your tutorial. It will consist of code snippets, text discussing the code, figures / videos of perhaps concepts that are hard to describe in text / code. Make sure any code snippets are formatted well and readable. Readers should also be able to copy/paste code snippets in your tutorial if they are attempting to follow along in their code editor as they read. 
+Since most of the rest of my code here is just specific game controller functions for my own game, I will not include it all in this tutorial, since I assume you would be making your own customized/personal game rather than an exact copy of this one. To view all of this Unity game code however, you can see my linked video at the top which goes into more detail, and my GitHub repository in the unityProject folder where my scripts are held.
 
 # Further Discussion/Conclusions.  
 Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.
