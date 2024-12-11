@@ -1,6 +1,8 @@
 # Recorded Tutorial Video (Overview, Demo, Code Tutorial):  
 https://youtu.be/3K3GtdHFqYo?si=SAowsqECHBNN2S8c
 
+My video includes a full tutorial as well after the overview and demo, covering everything written here and some additional details.
+
 # Overview  
 The platform focus of my app is Android Game Development. My app includes two main parts: 
 * Android Studio Jetpack Compose with Kotlin for the app screens and firebase functionality (launching screen, statistics/leaderboard, and login).
