@@ -1,4 +1,8 @@
+# Recorded Tutorial Video (Overview, Demo, Code Tutorial): https://youtu.be/3K3GtdHFqYo?si=SAowsqECHBNN2S8c
+
 # Overview  
+The platform focus of my app is Android Game Development. 
+
 Description of the platform focus area you studied as well as the demo app your reader will be implementing as they follow your tutorial. Use screenshots and/or video clips liberally to help your reader understand the proposed functionality of the demo app.\
 
 # Getting started  
