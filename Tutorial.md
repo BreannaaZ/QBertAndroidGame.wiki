@@ -49,6 +49,10 @@ Now you are ready to actually build the game. Firstly name the scene you are wor
 Once you have all these resources prepared, you can start adding things to the scene and positioning everything. Drag in a background, your player sprite, etc. Dragging in sprite sheets will automatically create an animation for you. Make sure to position everything in view of the camera, and you can open the game tab view to see how it looks like on the player's screen. In the scene you can also right click to create empty objects to just hold scripts like your game controller and also add a UI with the TextMeshPro package that will install. The inspector on the right will let you further customize and modify game objects that you create/drag in.
 ![image](https://github.com/user-attachments/assets/80301785-a090-444f-a98f-55c11bc19446)
 
+There are a few important notes for some game objects. If you want to add functionality for objects to collide, like the player and enemy, in the inspector add a component to them to add a collider. You can resize the collider in the scene window to fit the object best. Make sure to check the enemy for "isTrigger" and add a rigidbody component to your player as well- disable gravity on this so the player does not fall through the scene. Now you are ready to start adding scripts to your game object!
+
+In the scripts folder you create in assets, right click and create a MonoBehavior script. You can create different ones for the different game functions and objects. The two main scripts in my game are the GameController, which I attatched to an empty object, and the Player script which I added as a component to the Player. The GameController has a reference to the Player. The player script mainly handles player movement, animation, and collisions, and the GameController handles resetting/progressing the game, spawning enemies, tracking score and lives, etc. 
+
 
 
 
