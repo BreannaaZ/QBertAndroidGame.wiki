@@ -60,12 +60,12 @@ You can then call intent this to launch the game from a button press like so:
 ![image](https://github.com/user-attachments/assets/fe8bbeea-b88b-4a79-aefd-1e7944f77aa9)  
 Make sure to declare the context before this with something like: val context = LocalContext.current as? MainActivity
 
+My AuthViewModel includes all the functions to handle authetication and firestore statistics handling. For example here is the function to add a new user to the firestore database:
+![image](https://github.com/user-attachments/assets/02c7dd67-8258-4d07-90f3-f9a957658eab)
+And here are the variables I set in my AuthViewModel, which I observe in my main composable and statistics screen.   
+![image](https://github.com/user-attachments/assets/3cb27459-ff54-405c-9dce-a2b0de546091)  
 
-
-
-
-
-
+Once all your composables, navigation, unity integration, etc., are all prepared, you can simply build the app to your phone and run it!
 
 ## Unity
 There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into file > build profiles > and change the platform from the default Windows to Android. Then go into edit > project settings > player and customize the company name and product name. Find the package name here as well and take note of it; this will be important to be able to launch the Unity game from the Android Studio built app. Also scroll down and set the API version to the same as the Android Studio project. In configuration, change scripting backend to ILC2PP, and make sure ARM64 is checked. Change the input manager to old, since it cannot be both for building on mobile (unless you want to use the new one, but my game uses the old system).
