@@ -115,19 +115,27 @@ https://docs.unity3d.com/6000.0/Documentation/Manual/UnityasaLibrary-Android.htm
 https://medium.com/xrpractices/embedding-unity-app-inside-native-android-application-c7b82245f8af
 
 ### Data Passing
-There are multiple ways you can pass data between your Android Studio app and the Unity activity if you implement Unity as a library to the Android Studio app. You can use intents and broadcasts, which are explained in some of the tutorials, as well as here: https://discussions.unity.com/t/send-data-from-android-to-unity/207176
-One thing I also tried, but didn't end up using (I used firestore to communicate data instead), is saving data to a file in one part of the app that you can then read from in the other.
+There are multiple ways you can pass data between your Android Studio app and the Unity activity if you implement Unity as a library to the Android Studio app. You can use intents and broadcasts, which are explained in some of the tutorials, as well as here: https://discussions.unity.com/t/send-data-from-android-to-unity/207176  
+One thing I also tried, but didn't end up using (I used firestore to communicate data instead), is saving data to a file in one part of the app that you can then read from in the other.  
 
 ### Bug Fixes
-There is one major bug right now with using Unity and Firebase, that will cause it to not work once built to your phone (although it will work in the editor). It will cause errors stating that Firebase could not be initialized. The solution to this is to make sure you add as a iOS build support as a module to your Unity editor version (even if you are only using Android!). This will ensure the files are built and named properly, otherwise your Android file for firebase will be empty...
+There is one major bug right now with using Unity and Firebase, that will cause it to not work once built to your phone (although it will work in the editor). It will cause errors stating that Firebase could not be initialized. The solution to this is to make sure you add iOS build support as a module to your Unity editor version (even if you are only using Android!). This will ensure the files are built and named properly, otherwise your Android file for firebase will be empty...
 ![image](https://github.com/user-attachments/assets/a6a7c412-1f78-4bc3-bdca-e978b0d70e7f)
 
-
-
-
-Summary of your tutorial, including any other alternative approaches developers might pursue to implement the same functionality (e.g. third party components that can be used in lieu of the native features you have studied) related platform features the reader might want to refer to for further study, as well as a link to a github repo of your complete source code.
+Another bug that may cause your Unity app to fail on your phone but not in the editor is improper initialization of game objects, if you have a dependency loop, so make sure multiple objects do not require an instance of each other before they can be initialized. I would also recommend building and testing your game to your phone multiple times during development, not just at the end, or it will be a lot harder to find and fix issues like these, since your game may run fine in the editor but not when built to your phone (they are completely different environments after all!).
 
 # See Also Section:  
-In this final section of your tutorial, provide a list of references (with hyperlinks) to similar or related tutorials, particularly those tutorials that you found helpful in learning about your topic and preparing your own demo and code tutorial.
+* Documentation:
+** Unity Development Documentation / Guide
+https://developer.android.com/games/engines/unity/start-in-unity 
+Unity and Android Studio Integration Tutorial 
+https://discussions.unity.com/t/integration-unity-as-a-library-in-native-android-app/744894
+https://developer.android.com/training/basics/intents/sending  
+Firebase and Android Studio + Unity
+https://firebase.google.com/docs/unity/setup 
+https://developer.android.com/studio/write/firebase 
+Android Studio Jetpack Compose/Kotlin
+https://developer.android.com/jetpack?gad_source=1&gclid=CKXC6aWLnooDFcW8xQIdNHMBdw&gclsrc=ds 
+Assets credits are included in my GitHub repositories’ read me. 
 
 
