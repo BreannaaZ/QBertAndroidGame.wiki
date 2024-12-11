@@ -21,17 +21,29 @@ Describe the software development environment, the reader will need on his/her m
 * Unity Hub and Unity 6: https://unity.com/download
 You can download the newest Unity Hub version, I used Unity Hub 3.10.0, and through the Unity Hub you can download the Unity editor to start your project, which I used version 6000.0.25f1.  
 Create the project and name it whatever you want, and for the project, select the one that best matches your goals; there are multiple presets. I used 2D Mobile. 
+![image](https://github.com/user-attachments/assets/caa2a4c3-d3cf-4a04-95a1-218fc2a15252)
+![image](https://github.com/user-attachments/assets/fc49cbee-7c54-4674-9c9b-9748bbd2687d)
 
-* VSCode for C# Development 
+
+* VSCode for C# Development  
 You can use an alternative for C# development as well, but VSCode was included in the Unity editor download and was the most convenient. You will use this to write scripts for your game objects in Unity.
 
-* Android Studio Ladybug: https://developer.android.com/studio?gad_source=1&gclid=CKqG6dKNnooDFaKvxQIddv4KLg&gclsrc=ds 
+* Android Studio Ladybug: https://developer.android.com/studio?gad_source=1&gclid=CKqG6dKNnooDFaKvxQIddv4KLg&gclsrc=ds  
 Set up a simple empty project in Android Studio and use Jetpack Compose, let it build in Gradle.
 
-* Firebase: https://firebase.google.com/ 
-Set up a firebase project for authentication and firestore, and add both an android and unity part to it. Follow the instructions to integrate it into both. 
+* Firebase: https://firebase.google.com/  
+Set up a firebase project for authentication and firestore, and add both an android and unity part to it. Follow the instructions to integrate it into both, by writing the package name, adding the google_services json, etc. I added Firebase to Android Studio directly through Android Studio itself rather than manually adding everything as that was easier.
 
 # Step-by-step coding instructions.  
+
+## Android Studio
+The android studio portion of the app will follow much of what we did in class. Once you create your project and have the main activity, you can create the main screen composable and other screen composables, for the login page, create account page, and statistics page. 
+
+## Unity
+There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into 
+
+
+
 This could be subdivided into multiple sections as you see fit, but basically this will be the “meat” of your tutorial. It will consist of code snippets, text discussing the code, figures / videos of perhaps concepts that are hard to describe in text / code. Make sure any code snippets are formatted well and readable. Readers should also be able to copy/paste code snippets in your tutorial if they are attempting to follow along in their code editor as they read. 
 
 # Further Discussion/Conclusions.  
