@@ -56,6 +56,14 @@ In the scripts folder you create in assets, right click and create a MonoBehavio
 ![image](https://github.com/user-attachments/assets/b3b8a743-7ba1-4dbe-a091-1a264f297f61)
 
 In the game scripts, there are a few key things to know. The Awake() function is called only once at initialization, and Start() is called when the script is enabled, and Update() is called continuously; Update() is your main game loop that you will want to add actions that will constantly be occurring (ex. checking and handling input). Firstly in your scripts make sure to initialize all your variables and other components the script will depend on. You can then assign/set them in the Awake() or Start() function using variable_name = GetComponent<ComponentName>(); or variable_name = FindObjectsOfType<>(ObjectName); to set variables to other objects in the scene or set variables to components on the object (ex. in player you want to get the player's renderer component to handle enabling/disabling it, flipping it, etc.).
+![image](https://github.com/user-attachments/assets/1c443d09-a860-4c76-bee0-4a1ddeb5eb42)
+
+Now, just add functions as you need to handle your game, such as checking for a win/loss, checking for input, etc., and call these in Update(). This is how I get swipe input:
+![image](https://github.com/user-attachments/assets/cc1df90f-2f97-43d6-92c9-a0db39908361)
+
+Another important function Unity provides is checking for a collision trigger, which I have here to check if the player collides with an enemy:
+![image](https://github.com/user-attachments/assets/c744f4a6-399b-4a40-8794-fcdcf8f22bbd)
+
 
 
 
