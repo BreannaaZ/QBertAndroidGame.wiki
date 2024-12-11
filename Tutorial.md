@@ -30,6 +30,8 @@ You can use an alternative for C# development as well, but VSCode was included i
 
 * Android Studio Ladybug: https://developer.android.com/studio?gad_source=1&gclid=CKqG6dKNnooDFaKvxQIddv4KLg&gclsrc=ds  
 Set up a simple empty project in Android Studio and use Jetpack Compose, let it build in Gradle.
+![image](https://github.com/user-attachments/assets/d922f21a-d4a9-4648-95fd-75bafc516351)
+It is important to take note of the API version you select here, so you can set the one in Unity to be the same. 
 
 * Firebase: https://firebase.google.com/  
 Set up a firebase project for authentication and firestore, and add both an android and unity part to it. Follow the instructions to integrate it into both, by writing the package name, adding the google_services json, etc. I added Firebase to Android Studio directly through Android Studio itself rather than manually adding everything as that was easier.
@@ -40,7 +42,9 @@ Set up a firebase project for authentication and firestore, and add both an andr
 The android studio portion of the app will follow much of what we did in class. Once you create your project and have the main activity, you can create the main screen composable and other screen composables, for the login page, create account page, and statistics page. 
 
 ## Unity
-There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into 
+There are numerous tutorials online for developing simple games in Unity. There are a few main things to know for developing in Unity. Once you have the project created, first configure the settings to be correct. Go into file > build profiles > and change the platform from the default Windows to Android. Then go into edit > project settings > player and customize the company name and product name. Find the package name here as well and take note of it; this will be important to be able to launch the Unity game from the Android Studio built app. Also scroll down and set the API version to the same as the Android Studio project. In configuration, change scripting backend to ILC2PP, and make sure ARM64 is checked. Change the input manager to old, since it cannot be both for building on mobile (unless you want to use the new one, but my game uses the old system).
+![image](https://github.com/user-attachments/assets/4e1df2e3-2d77-48ae-a96a-5093edebe06a)
+
 
 
 
