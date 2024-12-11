@@ -126,7 +126,7 @@ Another bug that may cause your Unity app to fail on your phone but not in the e
 
 # See Also Section:  
 * Unity Development Documentation / Guide 
-*     https://developer.android.com/games/engines/unity/start-in-unity 
+* *     https://developer.android.com/games/engines/unity/start-in-unity 
 * Unity and Android Studio Integration Tutorial  
 *      https://discussions.unity.com/t/integration-unity-as-a-library-in-native-android-app/744894
 *      https://developer.android.com/training/basics/intents/sending  
